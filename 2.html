@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form HTML</title>
+    <!-- css: cascading style sheet-->
+    <style>
+      body {
+        background-color: grey;
+        /* bg color = properties : value*/
+        font-family:
+          "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+          Arial, sans-serif;
+        color: azure;
+      }
+      label {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 5px;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="date"],
+      select[name="agama"],
+      select {
+        width: 90%;
+        padding: 10px;
+        border: 1px solid #001bcc;
+        border-radius: 4px;
+      }
+      button.simpan {
+        padding: 10px;
+        background-color: black;
+        color: whitesmoke;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 40px;
+        margin-top: 50px;
+      }
+      button.batal {
+        padding: 10px;
+        background-color: white;
+        color: black;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 40px;
+        margin-top: 50px;
+      }
+      button.simpan:hover {
+        background-color: gold;
+      }
+      button.batal:hover {
+        background-color: red;
+      }
+      /* .title untuk ke class  */
+      /* #title untuk ke id */
+      .title h1:first-child {
+        color: #001bcc;
+      }
+      h1 {
+        color: blueviolet;
+      }
+      .container {
+        width: 400px;
+        margin: 50px auto;
+        background-color: maroon;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px green;
+      }
+
+      .form-group {
+        margin-bottom: 15px;
+      }
+      .radio-group,
+      .checkbox-group {
+        display: flex;
+        gap: 8px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- class: bisa lebih dari satu -->
+    <!-- id: unik tidak boleh sama -->
+    <div class="container">
+      <div id="title" class="title">
+        <h1 class="red">Ini Data Peserta 1</h1>
+      </div>
+      <form action="" method="post">
+        <div class="form-group">
+          <label for="">Nama Lengkap:</label>
+          <input type="text" placeholder="Isi nama lengkap anda" />
+        </div>
+        <div class="form-group">
+          <label for="">Email:</label>
+          <input type="text" placeholder="ex: admin123@gmail.com" />
+        </div>
+        <div class="form-group">
+          <label for="">Tanggal Lahir:</label>
+          <input type="date" />
+        </div>
+        <div class="form-group">
+          <label for="">Jenis Kelamin:</label>
+          <div class="radio-group">
+            <input
+              type="radio"
+              name="jenis_kelamin"
+              id="jenis_kelamin"
+              value="L" />Laki-Laki
+            <input
+              type="radio"
+              name="jenis_kelamin"
+              id="jenis_kelamin"
+              value="P" />Perempuan
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="">Agama:</label>
+          <select name="agama" id="agama">
+            <option value="">Pilih Agama</option>
+            <option value="">Islam</option>
+            <option value="">Kristen</option>
+            <option value="">Katolik</option>
+            <option value="">Hindu</option>
+            <option value="">Buddha</option>
+            <option value="">Konghuchu</option>
+            <option value="">Lainnya</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="">Hobi:</label>
+          <div class="checkbox-group">
+            <!-- <input type="checkbox" id="hobi" />Gaming -->
+            <input type="checkbox" id="hobi" />Ngoding
+            <input type="checkbox" id="hobi" />Nimpa Teks
+            <input type="checkbox" id="hobi" />Makar
+            <input type="checkbox" id="hobi" />Doom Scrolling
+            <!-- <input type="checkbox" id="hobi" />Prompting AI -->
+          </div>
+        </div>
+        <button class="simpan">Simpan</button>
+        <button class="batal">Cancel</button>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header {
+    background-color: greenyellow;
+    color: blueviolet;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background-color: cornflowerblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: bisque;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 900;
+}
+
+main {
+    display: flex;
+    min-height: 80vh;
+    background-color: wheat;
+}
+
+aside {
+    width: 250px;
+    background: violet;
+    color: darkblue;
+    padding: 15px;
+
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside ul li {
+    margin-bottom: 15px;
+}
+
+aside ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+section {
+    flex: 1;
+    background-color: whitesmoke;
+    padding: 20px;
+}
+
+footer {
+    background-color: cornflowerblue;
+    color: bisque;
+    text-align: right;
+    padding: 5px;
+}
+
+/* compile js dan css */

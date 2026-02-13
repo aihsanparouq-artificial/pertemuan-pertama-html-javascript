@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tipe Data</title>
+  </head>
+  <body>
+    <!-- "" '' :string -->
+    <script>
+      const nama_depan = "Abdullah Ihsan";
+      const nama_belakang = "Parouq";
+      // ``: template literal
+      // interpolation: ${}
+      let nama = "Budi";
+      let alamat = "Jakarta";
+      let pesan = `Halo ${nama}, tinggal di ${alamat} yahh?`;
+      let angka1 = "1";
+      let angka2 = "11";
+
+      let a = 5;
+      a += 10;
+      console.log(a);
+
+      let username = "admin";
+      let password = "admin";
+      // ==, === nilai + tipe data, !=: tidak sama dengan
+      // !==: tidak sama dengan + tipe data
+      // >, <, >=, <=
+
+      if (username == "admin") {
+        console.log("Anda benar");
+      }
+
+      console.log(5 === "5"); //false
+      console.log(5 > 10);
+      console.log(5 < 10);
+
+      if (username == "admin" && password == "123") {
+        console.log("anda berhasil login");
+      } else {
+        console.log("login gagal");
+      }
+
+      switch (username) {
+        case "admiq":
+          console.log("Iyain ajah min");
+          break;
+        default:
+          console.log("Anda siapa?");
+      }
+
+      // operator ternary: short if
+      let umur = 2;
+      let status = umur >= 20 ? "Dewasa" : "Anak-anak";
+      // kondisi ? nilai TrueJika : nilai FalseJika;
+      console.log(status);
+
+      console.log(nama_depan + " " + nama_belakang);
+      console.log(pesan);
+      console.log("Hasilnya adalah:", angka1 + angka2);
+      console.log(`Hasilnya adalah: ${angka1 + angka2}`);
+      console.log(`Hasilnya perkalian dari 10 X 10 adalah: ${10 * 10}`);
+    </script>
+  </body>
+</html>

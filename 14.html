@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Looping</title>
+  </head>
+  <body>
+    <h3>Looping / Perulangan</h3>
+    <p id="app"></p>
+    <script>
+      // array berbasis indeks dan berbasis assosiatif
+      //   cth: mobil['reza'] = assosiatif
+      //   cth: mobil[0] = indeks
+      const kota = "Andalus, Baghdad, Cordoba";
+      const mobil = ["BMW", "Volvo", "Mercy"];
+      console.log(mobil);
+      const len = mobil.length;
+
+      let text = "";
+      for (let i = 0; i < len; i++) {
+        if (mobil[i] === "Volvo") {
+          continue;
+        }
+        text += "Mobil yang kamu rusak adalah " + mobil[i] + "<br>";
+        // text += `Mobil berkunjung ke kota" $(mobil[i]) <br>`;
+        //     console.log("Mobil terdapat di " + mobil[i] + "<br>");
+      }
+
+      //   arrow function dan funcion
+      //   mobil.forEach((m) => {}); //arrow function
+
+      mobil.forEach(function (mb) {
+        console.log(`Mobil yang kamu rusak adalah ${mb}`);
+      }); //function
+      document.getElementById("app").innerHTML = text;
+    </script>
+  </body>
+</html>

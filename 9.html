@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ 2 Pak Reza</title>
+  </head>
+  <body>
+    <!--
+     Buatlah sistem passing grade.
+     Siswa dinyatakan lulus ketika memenuhi semua syarat sebagai berikut:
+     1. Nilai teori 75
+     1. Nilai praktek minimal 80
+     1. Kehadiran minimal 90%
+     1. Tidak memilki pelanggaran berat
+
+     Ketentuan:
+     Jika rata-rata > 90, maka lulus dengan predikat sangat baik
+     rata-rata > 85, Lulus dengan predikat baik
+     Selain itu lulus
+
+     Kehadiran kurang dari 90%, Tidak lulus (Kehadiran kurang)
+     Nilai teori < 75, tidak lulus (teori kurang)
+     Nilai praktek < 80, tidak lulus (praktek kurang)
+     Ada pelanggaran berat, tidak lulus (pelanggaran disiplin)
+
+     output:
+     Nama: asd asd
+     Rata-rata: 81.5
+     Status: Lulus
+
+     (nilaiTeori+nilaiPraktek)/2
+
+    -->
+    <script>
+      let siswa = "Abdul";
+      let teori = 80;
+      let praktek = 90;
+      let hadir = 90;
+      let pelanggaranBerat = false;
+      let rata2 = (teori + praktek) / 2;
+      let status;
+      let predikat;
+
+      console.log("Nama: " + siswa);
+      console.log("Rata-rata: " + rata2);
+      if (
+        teori < 75 ||
+        praktek < 80 ||
+        hadir < 90 ||
+        pelanggaranBerat == true
+      ) {
+        console.log("Status: " + (status = "Tidak Lulus"));
+      } else {
+        console.log("Status: " + (status = "Lulus"));
+      }
+
+      if (status == "Lulus") {
+        if (rata2 >= 90) {
+          console.log("Predikat: " + (predikat = "Sangat Baik"));
+        } else if (85 >= rata2 && 90 >= rata2) {
+          console.log("Predikat: " + (predikat = "Baik"));
+        } else {
+          console.log("Predikat: " + (predikat = "Cukup"));
+        }
+      } else {
+        if (teori < 75) {
+          console.log("Alasan: " + (status = "Nilai Teori Kurang"));
+        } else if (praktek < 80) {
+          console.log("Alasan: " + (status = "Nilai Praktek Kurang"));
+        } else if (hadir < 90) {
+          console.log("Alasan: " + (status = "Angka Kehadiran Kurang"));
+        } else if (pelanggaranBerat == true) {
+          console.log("Alasan: " + (status = "Pelanggaran Berat"));
+        }
+      }
+    </script>
+  </body>
+</html>

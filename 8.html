@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ 1 Pak Reza</title>
+  </head>
+  <body>
+    <!--
+        Hitung total ongkir
+        Kota: Jakarta, Bandung, Surabaya
+        Tarif per kg berbeda tiap kota
+        soal: Hitung total ongkir
+        jakarta, 10 kg 100.000
+
+        output: total ongkir: Rp. 100.000
+    -->
+    <script>
+      let tarif1 = 10000;
+      let tarif2 = 15000;
+      let tarif3 = 20000;
+      let berat = 6;
+      let kota = "Surabaya";
+
+      if (kota === "Jakarta") {
+        console.log(`Tarif anda adalah: ${berat * tarif1}`);
+      }
+      if (kota === "Bandung") {
+        console.log(`Tarif anda adalah: ${berat * tarif2}`);
+      }
+      if (kota === "Surabaya") {
+        console.log(`Tarif anda adalah: ${berat * tarif3}`);
+      } else {
+        console.log("Tarif Kota yang Anda Kunjungi Tidak Memiliki Data");
+      }
+    </script>
+  </body>
+</html>

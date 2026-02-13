@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+  </head>
+  <body>
+    <h1>To-Do List</h1>
+    <input type="text" id="task" placeholder="Masukkan Tugas" />
+    <button id="btn">Tambah</button>
+
+    <ul id="tasklist"></ul>
+
+    <script>
+        const btn = document.getElementById("btn");
+        const task = document.getElementById("task");
+        const tasklist = document.getElementById("tasklist");
+
+        btn.addEventListener("click", function () {
+          if (task.value.trim() === "") {
+            alert(
+              "Hah? Kosong? Astaghfirullahal Azhim. Kerja Lembur Bagai Quda, Sampai Lupa 'Orangtua, Oh Hati Terasa Durhaka",
+            );
+            return;
+          }
+          const li = document.createElement("li");
+          li.innerHTML = `
+          <span>${task.value}</span>
+          <button class= 'done'>Berhasil</button>
+          <button class= 'delete'>Delete</button>`;
+
+          tasklist.appendChild(li);
+          task.value = "";
+        });
+        tasklist.addEventListener("click", function (e) {
+          if (e.target.classList.contains("done")) {
+            e.target.previousElementSibling.style.textDecoration = "line-through";
+          if (e.target.classList.contains("delete")) {
+            e.target.parentElement.remove();
+          }
+        });
+      //   tasklist.addEventListener("click", function (e) {
+      //     if (e.target.classList.contains("delete")) {
+      //       const itemList = e.target.parentElement;
+      //       itemList.remove();
+      //     }
+      //   });
+    </script>
+  </body>
+</html>

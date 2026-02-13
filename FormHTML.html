@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormHTML</title>
+  </head>
+  <body>
+    <form action="proses.php" method="get">
+      <!-- <input type="text" name="info" /> -->
+      <!-- Pada form login, terdapat bbrp field dan elemen: 
+      1. Field untuk username atau email
+      2. Field dengan input password
+      3. Checkbox untuk remember me
+      4. Tombol untuk login -->
+      <fieldset>
+        <legend>Login</legend>
+        <p>
+          <label>Username:</label>
+          <input type="text" name="username" placeholder="username..." />
+        </p>
+        <p>
+          <label>Password:</label>
+          <input type="password" name="password" placeholder="password..." />
+        </p>
+        <p>
+          <label
+            ><input type="checkbox" name="remember" value="remember" />Remember
+            me</label
+          >
+        </p>
+        <p>
+          <input type="submit" name="submit" value="Login" />
+        </p>
+      </fieldset>
+    </form>
+  </body>
+</html>
